@@ -4,7 +4,20 @@ Tietoa tekijöistä
 
 Sovelluksen yleiskuvaus
 
+Sivusta kuvattu avaruusräiskintäpeli.
+Ominaisuudet: 
+* Eri vaikeusasteet (casual, hardcore, nightmare)
+* Eri näyttötilat
+* Tavaraluettelo ja kauppa
+* Co-op
+
+Sisältää:
+* Erityyppisiä vihollisia
+* Erityyppisiä aseita
+* Powerups, upgrades, collectibles yms.
+
 Kenelle sovellus on suunnattu, kohdeyleisö
+3-30 vuotiaat lapset, casual- ja hardcorepelaajat.
 
 Käyttöympäristö ja käytetyt teknologiat
 
@@ -24,6 +37,23 @@ Muista kertoa ajatuksista, pelkkä kaaviokuvio ei ole riittävä
 Työnjako
 
 Kuinka työnjako aiotaan hoitaa eli vastuut eri tehtäville
+
+| Viikko | Tehtävä | Vastuu |
+| ------- | ------ | ------ |
+| 8 | Ryhmä ja aihe | Kaikki |
+| 10 | Suunnitelma, yleiset | Kaikki |
+| 10 | Prototyyppi | Ville |
+| 10 | UML ja luokat | Ville/Kaikki |
+| 10 | Suunnitelma valmiiksi | Kari |
+| 10 | Mockups | Kari |
+| 10 | Alustavat grafiikat | Miska |
+| 10 | Pelisuunnittelu | Miska/Kaikki |
+| ? | Pelimoottori | Ville |
+| ? | Äänet | Kaikki |
+| ? | Musiikki | Ville/Miska |
+| ? | Käyttöliittymä | Kari |
+| 13 | Prototyyppi 2 | Kaikki |
+
 
 Työaikasuunnitelma (mitä aiotaan tehdään ja minä päivänä/viikkona, suunnitellut resurssit), kerää toteuma päivittäin/viikottain, esitä suunnitelmassa muutama tuleva viikko. Pohdi kuitenkin kokonaisuutta.
 

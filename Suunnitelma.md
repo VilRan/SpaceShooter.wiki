@@ -48,11 +48,11 @@ Kuinka työnjako aiotaan hoitaa eli vastuut eri tehtäville
 | 10 | Mockups | Kari |
 | 10 | Alustavat grafiikat | Miska |
 | 10 | Pelisuunnittelu | Miska/Kaikki |
+| 13 | Prototyyppi 2 | Kaikki |
 | ? | Pelimoottori | Ville |
 | ? | Äänet | Kaikki |
 | ? | Musiikki | Ville/Miska |
 | ? | Käyttöliittymä | Kari |
-| 13 | Prototyyppi 2 | Kaikki |
 
 
 Työaikasuunnitelma (mitä aiotaan tehdään ja minä päivänä/viikkona, suunnitellut resurssit), kerää toteuma päivittäin/viikottain, esitä suunnitelmassa muutama tuleva viikko. Pohdi kuitenkin kokonaisuutta.

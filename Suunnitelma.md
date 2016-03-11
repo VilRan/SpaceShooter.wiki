@@ -8,6 +8,11 @@ Kenelle sovellus on suunnattu, kohdeyleisö
 
 Käyttöympäristö ja käytetyt teknologiat
 
+* UWP
+* XAML
+* MonoGame
+
+
 Rakennekaavio
 
 Luokkamalli sovelluksesta, mitä luokkia sovelluksessa on ja niiden tärkeimmät tehtävät ja ominaisuudet sekä luokkien väliset suhteet, UML

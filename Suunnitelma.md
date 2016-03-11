@@ -10,16 +10,16 @@ Käyttöympäristö ja käytetyt teknologiat
 
 Rakennekaavio
 
-    Luokkamalli sovelluksesta, mitä luokkia sovelluksessa on ja niiden tärkeimmät tehtävät ja ominaisuudet sekä luokkien väliset suhteet, UML
+Luokkamalli sovelluksesta, mitä luokkia sovelluksessa on ja niiden tärkeimmät tehtävät ja ominaisuudet sekä luokkien väliset suhteet, UML
 
-    Suunnitelmassa alustava ajatus, loppuraportissa lopullinen rakenne ja perustelut muutoksille
+Suunnitelmassa alustava ajatus, loppuraportissa lopullinen rakenne ja perustelut muutoksille
 
-    Muista kertoa ajatuksista, pelkkä kaaviokuvio ei ole riittävä
+Muista kertoa ajatuksista, pelkkä kaaviokuvio ei ole riittävä
 
 Työnjako
 
-    Kuinka työnjako aiotaan hoitaa eli vastuut eri tehtäville
+Kuinka työnjako aiotaan hoitaa eli vastuut eri tehtäville
 
-    Työaikasuunnitelma (mitä aiotaan tehdään ja minä päivänä/viikkona, suunnitellut resurssit), kerää toteuma päivittäin/viikottain, esitä suunnitelmassa muutama tuleva viikko. Pohdi kuitenkin kokonaisuutta.
+Työaikasuunnitelma (mitä aiotaan tehdään ja minä päivänä/viikkona, suunnitellut resurssit), kerää toteuma päivittäin/viikottain, esitä suunnitelmassa muutama tuleva viikko. Pohdi kuitenkin kokonaisuutta.
 
 Näyttösuunnitelmat, mockups (sisällytä raporttiin ja kerro näytöistä).

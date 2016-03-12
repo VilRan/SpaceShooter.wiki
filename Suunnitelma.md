@@ -21,12 +21,16 @@ Kenelle sovellus on suunnattu, kohdeyleisö
 
 Käyttöympäristö ja käytetyt teknologiat
 
+* C#
 * UWP
 * XAML
 * MonoGame
 
 
 Rakennekaavio
+
+![Luokkakaavio](https://github.com/VilRan/SpaceShooter/blob/master/Documentation/ClassDiagram%20v0.1.PNG?raw=true)
+(v0.1, lisätietoja tulossa myöhemmin.)
 
 Luokkamalli sovelluksesta, mitä luokkia sovelluksessa on ja niiden tärkeimmät tehtävät ja ominaisuudet sekä luokkien väliset suhteet, UML
 

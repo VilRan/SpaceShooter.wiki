@@ -33,7 +33,7 @@ Sisältää:
 Pelin pääluokka, joka sisältää (käyttöliittymää lukuunottamatta) kaiken peliin kuuluvan sisällään. Se luodaan kerran ohjelman suorituksen alussa ja sitä käytetään sen loppuun asti. Periytyy MonoGamen Game-luokasta.
 
 ## AssetManager
-Pitää tallessa viittaukset pelin käyttämiin assetteihin, kuten tekstuureihin ja kenttien tietoihin. Säilyy koko ohjelman suorituksen ajan.
+Pitää tallessa viittaukset pelin käyttämiin assetteihin, kuten tekstuureihin ja kenttien muuttumattomiin tietoihin. Säilyy koko ohjelman suorituksen ajan.
 
 ## Session
 Luodaan kun pelaaja aloittaa uuden pelin. Sisältää kaikki kenttien välillä säilyvät tiedot, kuten pelaajan pistemäärän ja tavarat. Sisältää lisäksi aktiivisen kentän. Tämän luokan sisältö tallennetaan kun peli tallentuu.

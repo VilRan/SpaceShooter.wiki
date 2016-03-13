@@ -42,21 +42,21 @@ Työnjako
 
 Kuinka työnjako aiotaan hoitaa eli vastuut eri tehtäville
 
-| Viikko | Tehtävä | Vastuu |
-| ------- | ------ | ------ |
-| 8 | Ryhmä ja aihe | Kaikki |
-| 10 | Suunnitelma, yleiset | Kaikki |
-| 10 | Prototyyppi | Ville |
-| 10 | UML ja luokat | Ville/Kaikki |
-| 10 | Suunnitelma valmiiksi | Kari |
-| 10 | Mockups | Kari |
-| 10 | Alustavat grafiikat | Miska |
-| 10 | Pelisuunnittelu | Miska/Kaikki |
-| 13 | Prototyyppi 2 | Kaikki |
-| ? | Pelimoottori | Ville |
-| ? | Äänet | Kaikki |
-| ? | Musiikki | Ville/Miska |
-| ? | Käyttöliittymä | Kari |
+| Viikko | Tehtävä | Suun (h) | Tote (h) | Vastuu |
+| ------ | ------- | -------- | -------- | ------ |
+| 8 | Ryhmä ja aihe | | 1 | Kaikki |
+| 10 | Suunnitelma, yleiset | | 3,5 | Kaikki |
+| 10 | Prototyyppi | | 3 | Ville |
+| 10 | UML ja luokat | | | Ville/Kaikki |
+| 10 | Suunnitelma valmiiksi | | | Kari |
+| 10 | Mockups | | | Kari |
+| 10 | Alustavat grafiikat | | | Miska |
+| 10 | Pelisuunnittelu | | | Miska/Kaikki |
+| 13 | Prototyyppi 2 | | | Kaikki |
+| ? | Pelimoottori | | | Ville |
+| ? | Äänet | | | Kaikki |
+| ? | Musiikki | | | Ville/Miska |
+| ? | Käyttöliittymä | | | Kari |
 
 
 Työaikasuunnitelma (mitä aiotaan tehdään ja minä päivänä/viikkona, suunnitellut resurssit), kerää toteuma päivittäin/viikottain, esitä suunnitelmassa muutama tuleva viikko. Pohdi kuitenkin kokonaisuutta.

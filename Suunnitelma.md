@@ -3,8 +3,8 @@
 # Tietoa tekijöistä
 
 # Sovelluksen yleiskuvaus
+Sivusta kuvattu avaruusräiskintäpeli.
 
-# Sivusta kuvattu avaruusräiskintäpeli.
 Ominaisuudet: 
 * Eri vaikeusasteet (casual, hardcore, nightmare)
 * Eri näyttötilat

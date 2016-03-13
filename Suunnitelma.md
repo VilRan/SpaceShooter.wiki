@@ -26,17 +26,36 @@ Käyttöympäristö ja käytetyt teknologiat
 * XAML
 * MonoGame
 
-
-Rakennekaavio
-
+# Rakennekaavio
 ![Luokkakaavio](https://github.com/VilRan/SpaceShooter/blob/master/Documentation/ClassDiagram%20v0.1.PNG?raw=true)
-(v0.1, lisätietoja tulossa myöhemmin.)
 
-Luokkamalli sovelluksesta, mitä luokkia sovelluksessa on ja niiden tärkeimmät tehtävät ja ominaisuudet sekä luokkien väliset suhteet, UML
+## SpaceShooterGame
+Pelin pääluokka, joka sisältää (käyttöliittymää lukuunottamatta) kaiken peliin kuuluvan sisällään. Se luodaan kerran ohjelman suorituksen alussa ja sitä käytetään sen loppuun asti. Periytyy MonoGamen Game-luokasta.
 
-Suunnitelmassa alustava ajatus, loppuraportissa lopullinen rakenne ja perustelut muutoksille
+## AssetManager
+Pitää tallessa viittaukset pelin käyttämiin assetteihin, kuten tekstuureihin ja kenttien tietoihin. Säilyy koko ohjelman suorituksen ajan.
 
-Muista kertoa ajatuksista, pelkkä kaaviokuvio ei ole riittävä
+## Session
+Luodaan kun pelaaja aloittaa uuden pelin. Sisältää kaikki kenttien välillä säilyvät tiedot, kuten pelaajan pistemäärän ja tavarat. Sisältää lisäksi aktiivisen kentän. Tämän luokan sisältö tallennetaan kun peli tallentuu.
+
+## Level
+Näyttämö, jolla pelin pääesitys tapahtuu. Sisältää listat esiintyjistä (DynamicObject) sekä lavasteista (Particle.)
+
+## GameObject
+Abstrakti luokka, joka sisältää pelissä näytöllä liikkuvien olioiden perusominaisuuksia, kuten paikka, nopeus ja tekstuuri.
+
+## DynamicObject
+Toinen abstrakti luokka, joka lisää törmäystarkistuksen GameObject-luokan toimintoihin.
+
+## PlayerShip, Bullet, Asteroid
+Konkreettisia esimerkkejä DynamicObject-luokasta. Niissä määritellään tarkat ominaisuudet ja käyttäytyminen pelimaailmassa. PlayerShip esimerkiksi reagoi pelaajan syötteeseen ja asteroidit lentävät suoraan johonkin suuntaan.
+
+## Weapon, Machinegun
+Weapon on abstakti luokka joka määrittää pelaajan (ja ehkä joidenkin vihollisten) aseille yhteisen käyttäytymisen. Machinegun-luokka on luokan ensimmäinen konkreettinen toteutus.
+
+## Particle
+Kevyt ja "tyhmä" olio, jota päivitetään vain piirto-syklin aikana. Käytetään erikoistehosteissa eikä vaikuta suoraan pelimekaniikkoihin.
+
 
 Työnjako
 
@@ -47,7 +66,7 @@ Kuinka työnjako aiotaan hoitaa eli vastuut eri tehtäville
 | 8 | Ryhmä ja aihe | | 1 | Kaikki |
 | 10 | Suunnitelma, yleiset | | 3,5 | Kaikki |
 | 10 | Prototyyppi | | 3 | Ville |
-| 10 | UML ja luokat | 2 | | Ville/Kaikki |
+| 10 | UML ja luokat | 2 | 2 | Ville/Kaikki |
 | 10 | Mockups | | | Kari |
 | 10 | Alustavat grafiikat | | | Miska |
 | 10 | Suunnitelma valmiiksi | | | Kari |

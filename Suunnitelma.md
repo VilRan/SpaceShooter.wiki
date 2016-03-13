@@ -1,10 +1,10 @@
-Sisällysluettelo
+# Sisällysluettelo
 
-Tietoa tekijöistä
+# Tietoa tekijöistä
 
-Sovelluksen yleiskuvaus
+# Sovelluksen yleiskuvaus
 
-Sivusta kuvattu avaruusräiskintäpeli.
+# Sivusta kuvattu avaruusräiskintäpeli.
 Ominaisuudet: 
 * Eri vaikeusasteet (casual, hardcore, nightmare)
 * Eri näyttötilat
@@ -16,10 +16,10 @@ Sisältää:
 * Erityyppisiä aseita
 * Powerups, upgrades, collectibles yms.
 
-Kenelle sovellus on suunnattu, kohdeyleisö
+# Kenelle sovellus on suunnattu, kohdeyleisö
 3-30 vuotiaat lapset, casual- ja hardcorepelaajat. Alustana Windows 10.
 
-Käyttöympäristö ja käytetyt teknologiat
+# Käyttöympäristö ja käytetyt teknologiat
 
 * C#
 * UWP
@@ -57,10 +57,7 @@ Weapon on abstakti luokka joka määrittää pelaajan (ja ehkä joidenkin viholl
 Kevyt ja "tyhmä" olio, jota päivitetään vain piirto-syklin aikana. Käytetään erikoistehosteissa eikä vaikuta suoraan pelimekaniikkoihin.
 
 
-Työnjako
-
-Kuinka työnjako aiotaan hoitaa eli vastuut eri tehtäville
-
+# Työnjako
 | Viikko | Tehtävä | Suun (h) | Tote (h) | Vastuu |
 | ------ | ------- | -------- | -------- | ------ |
 | 8 | Ryhmä ja aihe | | 1 | Kaikki |
@@ -80,4 +77,4 @@ Kuinka työnjako aiotaan hoitaa eli vastuut eri tehtäville
 
 Työaikasuunnitelma (mitä aiotaan tehdään ja minä päivänä/viikkona, suunnitellut resurssit), kerää toteuma päivittäin/viikottain, esitä suunnitelmassa muutama tuleva viikko. Pohdi kuitenkin kokonaisuutta.
 
-Näyttösuunnitelmat, mockups (sisällytä raporttiin ja kerro näytöistä).
+# Näyttösuunnitelmat, mockups (sisällytä raporttiin ja kerro näytöistä).

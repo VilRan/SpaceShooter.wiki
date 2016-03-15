@@ -78,3 +78,27 @@ Kevyt ja "tyhmä" olio, jota päivitetään vain piirto-syklin aikana. Käytetä
 Työaikasuunnitelma (mitä aiotaan tehdään ja minä päivänä/viikkona, suunnitellut resurssit), kerää toteuma päivittäin/viikottain, esitä suunnitelmassa muutama tuleva viikko. Pohdi kuitenkin kokonaisuutta.
 
 # Näyttösuunnitelmat, mockups (sisällytä raporttiin ja kerro näytöistä).
+
+Pelin käyttöliittymä 
+
+![](https://github.com/VilRan/SpaceShooter/blob/master/Documentation/SpaceShooterGame.png)
+
+Päävalikko 
+
+![](https://github.com/VilRan/SpaceShooter/blob/master/Documentation/SpaceShooterMainMenu.png) 
+
+Options-valikko 
+
+![](https://github.com/VilRan/SpaceShooter/blob/master/Documentation/SpaceShooterOptions.png) 
+
+Uuden pelin valikko 
+
+![](https://github.com/VilRan/SpaceShooter/blob/master/Documentation/SpaceShooterNewGame.png) 
+
+Highscore-valikko 
+
+![](https://github.com/VilRan/SpaceShooter/blob/master/Documentation/SpaceShooterHighScore.png) 
+
+Kauppavalikko 
+
+![](https://github.com/VilRan/SpaceShooter/blob/master/Documentation/SpaceShooterShop.png) 

@@ -33,10 +33,16 @@ Sisältää:
 Pelin pääluokka, joka sisältää (käyttöliittymää lukuunottamatta) kaiken peliin kuuluvan sisällään. Se luodaan kerran ohjelman suorituksen alussa ja sitä käytetään sen loppuun asti. Periytyy MonoGamen Game-luokasta.
 
 ## AssetManager
-Pitää tallessa viittaukset pelin käyttämiin assetteihin, kuten tekstuureihin ja kenttien muuttumattomiin tietoihin. Säilyy koko ohjelman suorituksen ajan.
+Pitää tallessa viittaukset pelin käyttämiin assetteihin, kuten tekstuureihin ja LevelBlueprintteihin. Säilyy koko ohjelman suorituksen ajan.
+
+## LevelBlueprint
+Säilöö Levelien muuttumattomat tiedot.
 
 ## Session
-Luodaan kun pelaaja aloittaa uuden pelin. Sisältää kaikki kenttien välillä säilyvät tiedot, kuten pelaajan pistemäärän ja tavarat. Sisältää lisäksi aktiivisen kentän. Tämän luokan sisältö tallennetaan kun peli tallentuu.
+Luodaan kun pelaaja aloittaa uuden pelin. Sisältää kaikki kenttien välillä säilyvät tiedot kuten pistemäärän ja pelaajien tiedot. Sisältää lisäksi aktiivisen kentän. Tämän luokan sisältö tallennetaan kun peli tallentuu.
+
+## Player
+Session luokan palvelija, joka pitää yllä pelaajien tietoja.
 
 ## Level
 Näyttämö, jolla pelin pääesitys tapahtuu. Sisältää listat esiintyjistä (DynamicObject) sekä lavasteista (Particle.)
@@ -62,8 +68,8 @@ Kevyt ja "tyhmä" olio, jota päivitetään vain piirto-syklin aikana. Käytetä
 | ------ | ------- | -------- | -------- | ------ |
 | 8 | Ryhmä ja aihe | | 1 | Kaikki |
 | 10 | Suunnitelma, yleiset | | 3,5 | Kaikki |
-| 10 | Prototyyppi | | 3 | Ville |
-| 10 | UML ja luokat | 2 | 2 | Ville/Kaikki |
+| 10 | Prototyyppi | | 4 | Ville |
+| 10 | UML ja luokat | 2 | 3 | Ville/Kaikki |
 | 10 | Mockups | | | Kari |
 | 10 | Alustavat grafiikat | | | Miska |
 | 10 | Suunnitelma valmiiksi | | | Kari |

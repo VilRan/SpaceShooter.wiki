@@ -36,13 +36,13 @@ Pelin pääluokka, joka sisältää (käyttöliittymää lukuunottamatta) kaiken
 Pitää tallessa viittaukset pelin käyttämiin assetteihin, kuten tekstuureihin ja LevelBlueprintteihin. Säilyy koko ohjelman suorituksen ajan.
 
 ## LevelBlueprint
-Säilöö Levelien muuttumattomat tiedot.
+Ohjaa Level-luokan toimintaa tiedoilla, jotka eivät muutu pelin aikana.
 
 ## Session
 Luodaan kun pelaaja aloittaa uuden pelin. Sisältää kaikki kenttien välillä säilyvät tiedot kuten pistemäärän ja pelaajien tiedot. Sisältää lisäksi aktiivisen kentän. Tämän luokan sisältö tallennetaan kun peli tallentuu.
 
 ## Player
-Session luokan palvelija, joka pitää yllä pelaajien tietoja.
+Session-luokan palvelija, joka pitää yllä yksittäisten pelaajien tietoja.
 
 ## Level
 Näyttämö, jolla pelin pääesitys tapahtuu. Sisältää listat esiintyjistä (DynamicObject) sekä lavasteista (Particle.)

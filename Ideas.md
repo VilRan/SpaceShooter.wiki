@@ -6,6 +6,7 @@ Themes for levels:
 * -Space storm
 * -Enemy base/ moonstation
 * -Cave
+* -Hyperspace
 
 Weapons:
 
@@ -55,8 +56,15 @@ Enemies:
 * -Apes with rocket launchers
 * -Kamikazes
 * -Minelayer
+* -SuperLaser
 
-Bosses:
-
+Boss battle:
+* -Dropping sh*t on the player
+* -Solid fortress
+* -Moving boss
+* -Small, but Acefighter
+* -Alien/Organic
+* -SuperLaser
+  
 
 

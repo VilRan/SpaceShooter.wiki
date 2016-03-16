@@ -4,6 +4,7 @@ Theme:
 Invasion, Planet's orbit. Escaping from enemy fleet. No weapons at first! When special enemyship blows up, player can pick up the first gun. Enemyship debris is flying around.
 
 Timeline:
+
 | Time | Event |
 | ---- | ----- |
 |2,5 min| Miniboss|

@@ -1,40 +1,40 @@
 Themes for levels:
 
--Icy
--Hot
--Asteroid
--Space storm
--Enemy base/ moonstation
--Cave
+*-Icy
+*-Hot
+*-Asteroid
+*-Space storm
+*-Enemy base/ moonstation
+*-Cave
 
 Weapons:
 
--Rocket launcher
+*-Rocket launcher
   *Epic Rocket Launcher full auto mode
--Railgun
--Laser
+*-Railgun
+*-Laser
   *Chargeable Laser
--Machinegun (already done)
+*-Machinegun (already done)
   *Dual machinegun
--Nuclear Bomb
--EMP
--Acid cannon
--Water cannon
--Plasma cannon
--Shotgun
--Flak cannon
+*-Nuclear Bomb
+*-EMP
+*-Acid cannon
+*-Water cannon
+*-Plasma cannon
+*-Shotgun
+*-Flak cannon
 
 PowerUps:
--Drone with guns
--Invincibility shield
--Repair kit
--SpeedBooster
--Legendary guns
+*-Drone with guns
+*-Invincibility shield
+*-Repair kit
+*-SpeedBooster
+*-Legendary guns
 
 Upgrades:
--Shield chargeable
--More armor
--More speed
--Money magnet
+*-Shield chargeable
+*-More armor
+*-More speed
+*-Money magnet
 
 

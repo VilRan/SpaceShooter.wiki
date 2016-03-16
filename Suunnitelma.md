@@ -71,11 +71,11 @@ Kevyt ja "tyhmä" olio, jota päivitetään vain piirto-syklin aikana. Käytetä
 | 10 | Prototyyppi | | 4 | Ville |
 | 10 | UML ja luokat | 2 | 3 | Ville/Kaikki |
 | 11 | Mockups | | 1,5 | Kari |
+| 11 | Pelisuunnittelu | | 2 | Miska/Kaikki |
 | 12 | Esitelmä valmiiksi | | 1,5 | Miska |
 | 12 | Suunnitelma valmiiksi | | 1 | Kari |
 | 14 | Prototyyppi 2 | | | Kaikki |
 | ? | Alustavat grafiikat | | | Miska |
-| ? | Pelisuunnittelu | | | Miska/Kaikki |
 | ? | Pelimoottori | | | Ville |
 | ? | Äänet | | | Kaikki |
 | ? | Musiikki | | | Ville/Miska |

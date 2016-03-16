@@ -14,6 +14,7 @@ Weapons:
 * -Railgun
 * -Laser
   * Chargeable Laser
+  * Faster Laser
 * -Machinegun (already done)
   * Dual machinegun
 * -Nuclear Bomb
@@ -36,5 +37,26 @@ Upgrades:
 * -More armor
 * -More speed
 * -Money magnet
+
+Enemies:
+* -Asteroids
+* -Tentacle aliens
+* -Battleships
+* -Carriers
+* -Repair drones
+* -Bombers
+* -Fighters
+* -Turrets
+* -Teleporters
+* -Dividers
+* -Robbers
+* -Civilians
+* -Invisibles
+* -Apes with rocket launchers
+* -Kamikazes
+* -Minelayer
+
+Bosses:
+
 
 

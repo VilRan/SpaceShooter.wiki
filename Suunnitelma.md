@@ -27,7 +27,7 @@ Sisältää:
 * MonoGame
 
 # Rakennekaavio
-![Luokkakaavio](https://github.com/VilRan/SpaceShooter/blob/master/Documentation/ClassDiagram%20v0.1.1.PNG?raw=true)
+![Luokkakaavio](https://github.com/VilRan/SpaceShooter/blob/master/Documentation/ClassDiagram%20v0.1.2.PNG?raw=true)
 
 ## SpaceShooterGame
 Pelin pääluokka, joka sisältää (käyttöliittymää lukuunottamatta) kaiken peliin kuuluvan sisällään. Se luodaan kerran ohjelman suorituksen alussa ja sitä käytetään sen loppuun asti. Periytyy MonoGamen Game-luokasta.

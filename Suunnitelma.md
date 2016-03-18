@@ -17,10 +17,11 @@ Sisältää:
 * Powerups, upgrades, collectibles yms.
 
 # Kenelle sovellus on suunnattu, kohdeyleisö
-3-30 vuotiaat lapset, casual- ja hardcorepelaajat. Alustana Windows 10.
+3-30 vuotiaat lapset, casual- ja hardcorepelaajat.
 
 # Käyttöympäristö ja käytetyt teknologiat
 
+* Windows 10
 * C#
 * UWP
 * XAML

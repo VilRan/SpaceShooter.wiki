@@ -73,7 +73,7 @@ Kevyt ja "tyhmä" olio, jota päivitetään vain piirto-syklin aikana. Käytetä
 | 10 | UML ja luokat | 2 | 3 | Ville/Kaikki |
 | 11 | Mockups | | 1,5 | Kari |
 | 11 | Pelisuunnittelu | | 2 | Miska/Kaikki |
-| 11 | Pelimoottori | | 1 | Ville |
+| 11 | Pelimoottori | | 2 | Ville |
 | 12 | Esitelmä valmiiksi | | 1,5 | Miska |
 | 12 | Suunnitelma valmiiksi | | 1 | Kari |
 | 14 | Prototyyppi 2 | | | Kaikki |

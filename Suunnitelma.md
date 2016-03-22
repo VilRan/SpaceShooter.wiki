@@ -49,6 +49,9 @@ Session-luokan palvelija, joka pitää yllä yksittäisten pelaajien tietoja.
 ## Level
 Näyttämö, jolla pelin pääesitys tapahtuu. Sisältää listat esiintyjistä (DynamicObject) sekä lavasteista (Particle.)
 
+## Camera
+Käytetään ruudun vierittämiseen Levelin laidalta toiseen. Levelin etenemistahtia voidaan muokata muokkaamalla kameran etenemisnopeutta.
+
 ## GameObject
 Abstrakti luokka, joka sisältää pelissä näytöllä liikkuvien olioiden perusominaisuuksia, kuten paikka, nopeus ja tekstuuri.
 
@@ -63,6 +66,9 @@ Weapon on abstakti luokka joka määrittää pelaajan (ja ehkä joidenkin viholl
 
 ## Particle
 Kevyt ja "tyhmä" olio, jota päivitetään vain piirto-syklin aikana. Käytetään erikoistehosteissa eikä vaikuta suoraan pelimekaniikkoihin.
+
+## DrawEventArgs, UpdateEventArgs, CollisionEventArgs, FireEventArgs
+Käytetään parametrien välittämiseen nimiensä mukaisille virtuaalisille funktioille. Tämä siksi, että säästytään ehkä kymmenien metodien muokkaukselta, jos parametreja halutaan muokata jossakin vaiheessa.
 
 
 # Työnjako

@@ -91,6 +91,7 @@ Kevyt ja "tyhmä" olio, jota päivitetään vain piirto-syklin aikana. Käytetä
 | ? | Alustavat grafiikat | 10 | | Miska |
 | ? | Äänet | 2 | | Kaikki |
 | ? | Musiikki | 10 | | Ville/Miska |
+| ? | Viimeistely | 20 | | Kaikki |
 
 
 Työaikasuunnitelma (mitä aiotaan tehdään ja minä päivänä/viikkona, suunnitellut resurssit), kerää toteuma päivittäin/viikottain, esitä suunnitelmassa muutama tuleva viikko. Pohdi kuitenkin kokonaisuutta.

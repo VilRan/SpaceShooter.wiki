@@ -12,6 +12,7 @@ Ominaisuudet:
 * Co-op
 
 Sisältää:
+* Eri teemaisia tasoja
 * Erityyppisiä vihollisia
 * Erityyppisiä aseita
 * Powerups, upgrades, collectibles yms.

@@ -26,7 +26,7 @@ Sisältää:
 * UWP
 * XAML
 * MonoGame
-* Git
+* Git (https://github.com/VilRan/SpaceShooter)
 
 # Rakennekaavio
 ![Luokkakaavio](https://github.com/VilRan/SpaceShooter/blob/master/Documentation/ClassDiagram%20v0.1.3.PNG?raw=true)
@@ -68,22 +68,26 @@ Kevyt ja "tyhmä" olio, jota päivitetään vain piirto-syklin aikana. Käytetä
 # Työnjako
 | Viikko | Tehtävä | Suun (h) | Tote (h) | Vastuu |
 | ------ | ------- | -------- | -------- | ------ |
-| 8 | Ryhmä ja aihe | | 1 | Kaikki |
-| 10 | Suunnitelma, aloitus | | 3,5 | Kaikki |
+| 8 | Ryhmä ja aihe | | 0.5 | Kaikki |
 | 10 | Prototyyppi | | 4 | Ville |
+| 10 | Suunnitelma, aloitus | | 3,5 | Kaikki |
 | 10 | UML ja luokat | 2 | 3 | Ville/Kaikki |
-| 11 | Mockups | | 1,5 | Kari |
-| 11 | Pelisuunnittelu | | 2 | Miska/Kaikki |
-| 11 | Pelimoottori | | 2 | Ville |
-| 12 | Esitelmä valmiiksi | | 1,5 | Miska |
-| 12 | Suunnitelma valmiiksi | | 1 | Kari |
+| 11 | Mockups | 2 | 1,5 | Kari |
+| 11 | Pelisuunnittelu | 3 | 2 | Miska/Kaikki |
+| 11 | Pelimoottori | 3 | 2 | Ville |
+| 12 | Pelimoottori | 3 | 1 | Ville |
+| 12 | Musiikki | 1 | 1 | Miska |
+| 12 | Esitelmä valmiiksi | 2 | 2 | Miska |
+| 12 | Suunnitelma valmiiksi | 2 | 2 | Kari |
+| 14 | Päävalikko/Uusi peli | 5 | | Kari |
+| 14 | Asetukset/Highscore | 5 | | Miska |
+| 14 | Tavaraluettelo/Kauppa | 5 | | Ville |
 | 14 | Prototyyppi 2 | | | Kaikki |
-| ? | Alustavat grafiikat | | | Miska |
-| ? | Äänet | | | Kaikki |
-| ? | Musiikki | | | Ville/Miska |
-| ? | Päävalikko/Uusi peli | | | Kari |
-| ? | Asetukset/Highscore | | | Miska |
-| ? | Tavaraluettelo/Kauppa | | | Ville |
+| ? | Pelisuunnittelu | 5 | | Miska/Kaikki |
+| ? | Pelimoottori |  15 | | Ville |
+| ? | Alustavat grafiikat | 10 | | Miska |
+| ? | Äänet | 2 | | Kaikki |
+| ? | Musiikki | 10 | | Ville/Miska |
 
 
 Työaikasuunnitelma (mitä aiotaan tehdään ja minä päivänä/viikkona, suunnitellut resurssit), kerää toteuma päivittäin/viikottain, esitä suunnitelmassa muutama tuleva viikko. Pohdi kuitenkin kokonaisuutta.

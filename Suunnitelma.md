@@ -85,6 +85,9 @@ Kevyt ja "tyhmä" olio, jota päivitetään vain piirto-syklin aikana. Käytetä
 | 14 | Prototyyppi 2 | | | Kaikki |
 | ? | Pelisuunnittelu | 5 | | Miska/Kaikki |
 | ? | Pelimoottori |  15 | | Ville |
+| ? | Viholliset, ohjelmointi | 10 |  | Kari |
+| ? | Aseet, ohjelmointi | 10 |  | Kari |
+| ? | Erikoistehosteet | 10 |  | Miska |
 | ? | Alustavat grafiikat | 10 | | Miska |
 | ? | Äänet | 2 | | Kaikki |
 | ? | Musiikki | 10 | | Ville/Miska |

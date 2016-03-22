@@ -26,6 +26,7 @@ Sisältää:
 * UWP
 * XAML
 * MonoGame
+* Git
 
 # Rakennekaavio
 ![Luokkakaavio](https://github.com/VilRan/SpaceShooter/blob/master/Documentation/ClassDiagram%20v0.1.3.PNG?raw=true)

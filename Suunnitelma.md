@@ -82,7 +82,7 @@ Käytetään parametrien välittämiseen nimiensä mukaisille virtuaalisille fun
 | 11 | Mockups | 2 | 1,5 | Kari |
 | 11 | Pelisuunnittelu | 3 | 2 | Miska/Kaikki |
 | 11 | Pelimoottori | 3 | 2 | Ville |
-| 12 | Pelimoottori | 3 | 1 | Ville |
+| 12 | Pelimoottori | 3 | 3 | Ville |
 | 12 | Musiikki | 1 | 1 | Miska |
 | 12 | Esitelmä valmiiksi | 2 | 2 | Miska |
 | 12 | Suunnitelma valmiiksi | 2 | 2 | Kari |

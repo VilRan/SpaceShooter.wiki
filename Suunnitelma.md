@@ -93,7 +93,7 @@ Käytetään parametrien välittämiseen nimiensä mukaisille virtuaalisille fun
 | ? | Pelisuunnittelu | 5 | | Miska/Kaikki |
 | ? | Pelimoottori |  15 | | Ville |
 | ? | Viholliset, ohjelmointi | 10 |  | Kari |
-| ? | Aseet, ohjelmointi | 10 |  | Kari |
+| ? | Aseet, ohjelmointi | 10 | 3 | Kari |
 | ? | Erikoistehosteet | 10 |  | Miska |
 | ? | Alustavat grafiikat | 10 | | Miska |
 | ? | Äänet | 2 | | Kaikki |

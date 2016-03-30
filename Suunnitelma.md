@@ -86,14 +86,14 @@ Käytetään parametrien välittämiseen nimiensä mukaisille virtuaalisille fun
 | 12 | Musiikki | 1 | 1 | Miska |
 | 12 | Esitelmä valmiiksi | 2 | 2 | Miska |
 | 12 | Suunnitelma valmiiksi | 2 | 2 | Kari |
+| 13 | Viholliset, ohjelmointi | 10 | 2 | Kari |
+| 13 | Aseet, ohjelmointi | 10 | 3 | Kari |
 | 14 | Päävalikko/Uusi peli | 5 | | Kari |
 | 14 | Asetukset/Highscore | 5 | | Miska |
 | 14 | Tavaraluettelo/Kauppa | 5 | | Ville |
 | 14 | Prototyyppi 2 | | | Kaikki |
 | ? | Pelisuunnittelu | 5 | | Miska/Kaikki |
 | ? | Pelimoottori |  15 | | Ville |
-| ? | Viholliset, ohjelmointi | 10 |  | Kari |
-| ? | Aseet, ohjelmointi | 10 | 3 | Kari |
 | ? | Erikoistehosteet | 10 |  | Miska |
 | ? | Alustavat grafiikat | 10 | | Miska |
 | ? | Äänet | 2 | | Kaikki |

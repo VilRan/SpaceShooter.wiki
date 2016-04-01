@@ -88,7 +88,7 @@ Käytetään parametrien välittämiseen nimiensä mukaisille virtuaalisille fun
 | 12 | Suunnitelma valmiiksi | 2 | 2 | Kari |
 | 13 | Viholliset, ohjelmointi | 10 | 4 | Kari |
 | 13 | Aseet, ohjelmointi | 10 | 3 | Kari |
-| 13 | Pelimoottori |  15 | 3 | Ville |
+| 13 | Pelimoottori |  15 | 4 | Ville |
 | 14 | Päävalikko/Uusi peli | 5 | | Kari |
 | 14 | Asetukset/Highscore | 5 | | Miska |
 | 14 | Tavaraluettelo/Kauppa | 5 | | Ville |

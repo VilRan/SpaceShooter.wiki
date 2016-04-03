@@ -83,7 +83,7 @@ Käytetään parametrien välittämiseen nimiensä mukaisille virtuaalisille fun
 | 11 | Pelisuunnittelu | 3 | 2 | Miska/Kaikki |
 | 11 | Pelimoottori | 3 | 2 | Ville |
 | 12 | Pelimoottori | 3 | 3 | Ville |
-| 12 | Musiikki | 1 | 1 | Miska |
+| 12 | Musiikki | 1 | 3,5 | Miska |
 | 12 | Esitelmä valmiiksi | 2 | 2 | Miska |
 | 12 | Suunnitelma valmiiksi | 2 | 2 | Kari |
 | 13 | Viholliset, ohjelmointi | 10 | 4 | Kari |
@@ -95,7 +95,7 @@ Käytetään parametrien välittämiseen nimiensä mukaisille virtuaalisille fun
 | 14 | Prototyyppi 2 | | | Kaikki |
 | ? | Pelisuunnittelu | 5 | | Miska/Kaikki |
 | ? | Erikoistehosteet | 10 |  | Miska |
-| ? | Alustavat grafiikat | 10 | | Miska |
+| ? | Alustavat grafiikat | 10 | 1 | Miska |
 | ? | Äänet | 2 | | Kaikki |
 | ? | Musiikki | 10 | | Ville/Miska |
 | ? | Viimeistely | 20 | | Kaikki |

@@ -102,9 +102,6 @@ Käytetään parametrien välittämiseen nimiensä mukaisille virtuaalisille fun
 | ? | Musiikki | 10 | | Ville/Miska |
 | ? | Viimeistely | 20 | | Kaikki |
 
-
-Työaikasuunnitelma (mitä aiotaan tehdään ja minä päivänä/viikkona, suunnitellut resurssit), kerää toteuma päivittäin/viikottain, esitä suunnitelmassa muutama tuleva viikko. Pohdi kuitenkin kokonaisuutta.
-
 # Näyttösuunnitelmat, mockups (sisällytä raporttiin ja kerro näytöistä).
 
 Pelin käyttöliittymä 

@@ -90,7 +90,7 @@ Käytetään parametrien välittämiseen nimiensä mukaisille virtuaalisille fun
 | 13 | Aseet, ohjelmointi | 10 | 3 | Kari |
 | 13 | Pelimoottori |  5 | 4 | Ville |
 | 13 | Alustavat grafiikat | 10 | 1 | Miska |
-| 12 | Musiikki | 2,5 | 2,5 | Miska |
+| 13 | Musiikki | 2,5 | 2,5 | Miska |
 | 14 | Pelimoottori |  10 | 1 | Ville |
 | 14 | Päävalikko/Uusi peli | 5 | | Kari |
 | 14 | Asetukset/Highscore | 5 | | Miska |

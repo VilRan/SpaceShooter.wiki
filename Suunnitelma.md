@@ -75,7 +75,7 @@ Käytetään parametrien välittämiseen nimiensä mukaisille virtuaalisille fun
 # Työnjako
 | Viikko | Tehtävä | Suun (h) | Tote (h) | Vastuu |
 | ------ | ------- | -------- | -------- | ------ |
-| 8 | Ryhmä ja aihe | | 0.5 | Kaikki |
+| 8 | Ryhmä ja aihe | | 0,5 | Kaikki |
 | 10 | Prototyyppi | | 4 | Ville |
 | 10 | Suunnitelma, aloitus | | 3,5 | Kaikki |
 | 10 | UML ja luokat | 2 | 3 | Ville/Kaikki |
@@ -83,19 +83,21 @@ Käytetään parametrien välittämiseen nimiensä mukaisille virtuaalisille fun
 | 11 | Pelisuunnittelu | 3 | 2 | Miska/Kaikki |
 | 11 | Pelimoottori | 3 | 2 | Ville |
 | 12 | Pelimoottori | 3 | 3 | Ville |
-| 12 | Musiikki | 1 | 3,5 | Miska |
+| 12 | Musiikki | 1 | 1 | Miska |
 | 12 | Esitelmä valmiiksi | 2 | 2 | Miska |
 | 12 | Suunnitelma valmiiksi | 2 | 2 | Kari |
 | 13 | Viholliset, ohjelmointi | 10 | 4 | Kari |
 | 13 | Aseet, ohjelmointi | 10 | 3 | Kari |
-| 13 | Pelimoottori |  15 | 4 | Ville |
+| 13 | Pelimoottori |  5 | 4 | Ville |
+| 13 | Alustavat grafiikat | 10 | 1 | Miska |
+| 12 | Musiikki | 2,5 | 2,5 | Miska |
+| 14 | Pelimoottori |  10 | 1 | Ville |
 | 14 | Päävalikko/Uusi peli | 5 | | Kari |
 | 14 | Asetukset/Highscore | 5 | | Miska |
 | 14 | Tavaraluettelo/Kauppa | 5 | | Ville |
 | 14 | Prototyyppi 2 | | | Kaikki |
 | ? | Pelisuunnittelu | 5 | | Miska/Kaikki |
 | ? | Erikoistehosteet | 10 |  | Miska |
-| ? | Alustavat grafiikat | 10 | 1 | Miska |
 | ? | Äänet | 2 | | Kaikki |
 | ? | Musiikki | 10 | | Ville/Miska |
 | ? | Viimeistely | 20 | | Kaikki |

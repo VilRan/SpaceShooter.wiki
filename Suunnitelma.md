@@ -86,7 +86,7 @@ Käytetään parametrien välittämiseen nimiensä mukaisille virtuaalisille fun
 | 12 | Musiikki | 1 | 1 | Miska |
 | 12 | Esitelmä valmiiksi | 2 | 2 | Miska |
 | 12 | Suunnitelma valmiiksi | 2 | 2 | Kari |
-| 13 | Viholliset, ohjelmointi | 10 | 4 | Kari |
+| 13 | Viholliset, ohjelmointi | 10 | 5 | Kari |
 | 13 | Aseet, ohjelmointi | 10 | 3 | Kari |
 | 13 | Pelimoottori |  5 | 4 | Ville |
 | 13 | Alustavat grafiikat | 10 | 1 | Miska |

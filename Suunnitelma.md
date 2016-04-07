@@ -73,6 +73,32 @@ Käytetään parametrien välittämiseen nimiensä mukaisille virtuaalisille fun
 
 
 # Työnjako
+
+Toteutuneet/suunnitellut tunnit per viikko.
+
+| Tehtävä                 | 8   | 10  | 11    | 12  | 13  | 14  | 15  | 16  | 17  | Vastuu        |
+| ----------------------- | --- | --- | ----- | --- | --- | --- | --- | --- | --- | ------------- |
+| Ryhmä ja aihe           | 0,5 |     |       |     |     |     |     |     |     | Kaikki        |
+| Prototyyppi 1           |     | 4   |       |     |     |     |     |     |     | Ville         |
+| Suunnitelma             |     | 3,5 |       |     |     |     |     |     |     | Kaikki        |
+| Esitelmä                |     |     |       |     |     |     |     |     |     | Miska         |
+| UML ja luokat           |     | 3/2 |       |     |     |     |     |     |     | Ville/Kaikki  |
+| Mockupit                |     |     | 1,5/2 |     |     |     |     |     |     | Kari          |
+| Pelisuunnittelu         |     |     | 2/3   |     |     |     |     |     |     | Miska/Kaikki  |
+| Pelimoottori            |     |     | 2/3   | 2/3 |     |     |     |     |     | Ville         |
+| Musiikki                |     |     |       |     |     |     |     |     |     |               |
+| Viholliset, ohjelmointi |     |     |       |     |     |     |     |     |     |               |
+| Aseet, ohjelmointi      |     |     |       |     |     |     |     |     |     |               |
+| Grafiikat               |     |     |       |     |     |     |     |     |     |               |
+| Erikoistehosteet        |     |     |       |     |     |     |     |     |     |               |
+| Päävalikko/Uusi peli    |     |     |       |     |     |     |     |     |     |               |
+| Asetukset/Highscore     |     |     |       |     |     |     |     |     |     |               |
+| Tavaraluettelo/Kauppa   |     |     |       |     |     |     |     |     |     |               |
+| Äänet                   |     |     |       |     |     |     |     |     |     |               |
+
+
+Vanha:
+
 | Viikko | Tehtävä | Suun (h) | Tote (h) | Vastuu |
 | ------ | ------- | -------- | -------- | ------ |
 | 8 | Ryhmä ja aihe | | 0,5 | Kaikki |

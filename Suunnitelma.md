@@ -75,7 +75,7 @@ Käytetään parametrien välittämiseen nimiensä mukaisille virtuaalisille fun
 # Työnjako
 
 Toteutuneet/suunnitellut tunnit per viikko.
-
+<!---
 ---
 
 | Tehtävä                 | 8   | 10  | 11    | 12  | 13  | 14    | 15  | 16  | 17  | Vastuu        |
@@ -101,7 +101,7 @@ Toteutuneet/suunnitellut tunnit per viikko.
 ---
 
 Vanha:
-
+-->
 | Viikko | Tehtävä | Suun (h) | Tote (h) | Vastuu |
 | ------ | ------- | -------- | -------- | ------ |
 | 8 | Ryhmä ja aihe | | 0,5 | Kaikki |
@@ -120,12 +120,13 @@ Vanha:
 | 13 | Pelimoottori |  5 | 4 | Ville |
 | 13 | Alustavat grafiikat | 10 | 1 | Miska |
 | 13 | Musiikki | 2,5 | 2,5 | Miska |
-| 14 | Pelimoottori |  10 | 1 | Ville |
+| 14 | Pelimoottori |  10 | 2 | Ville |
 | 14 | Päävalikko/Uusi peli | 5 | | Kari |
 | 14 | Asetukset/Highscore | 5 | | Miska |
 | 14 | Tavaraluettelo/Kauppa | 5 | | Ville |
-| 14 | Prototyyppi 2 | | | Kaikki |
 | 14 | Viholliset, ohjelmointi | 10 | 1 | Kari |
+| 14 | Musiikki | 10 | 1 | Ville/Miska |
+| 14 | Prototyyppi 2 | | | Kaikki |
 | ? | Pelisuunnittelu | 5 | | Miska/Kaikki |
 | ? | Erikoistehosteet | 10 |  | Miska |
 | ? | Äänet | 2 | | Kaikki |

@@ -123,7 +123,7 @@ Vanha:
 | 14 | Pelimoottori |  10 | 2 | Ville |
 | 14 | Päävalikko/Uusi peli | 5 | | Kari |
 | 14 | Asetukset/Highscore | 5 | | Miska |
-| 14 | Tavaraluettelo/Kauppa | 5 | | Ville |
+| 14 | Tavaraluettelo/Kauppa | 5 | 2 | Ville |
 | 14 | Viholliset, ohjelmointi | 10 | 1 | Kari |
 | 14 | Musiikki | 10 | 1 | Ville/Miska |
 | 14 | Prototyyppi 2 | | | Kaikki |

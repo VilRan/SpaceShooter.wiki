@@ -120,16 +120,16 @@ Vanha:
 | 13 | Pelimoottori |  5 | 4 | Ville |
 | 13 | Alustavat grafiikat | 10 | 1 | Miska |
 | 13 | Musiikki | 2,5 | 2,5 | Miska |
-| 14 | Pelimoottori |  10 | 2 | Ville |
+| 14 | Pelimoottori |  10 | 4 | Ville |
 | 14 | Päävalikko/Uusi peli | 5 | | Kari |
 | 14 | Asetukset/Highscore | 5 | | Miska |
 | 14 | Tavaraluettelo/Kauppa | 5 | 2 | Ville |
 | 14 | Viholliset, ohjelmointi | 10 | 1 | Kari |
-| 14 | Musiikki | 10 | 1 | Ville/Miska |
+| 14 | Musiikki | 10 | 1 | Ville |
+| 14 | Äänet | 2 | 0,5 | Kaikki |
 | 14 | Prototyyppi 2 | | | Kaikki |
 | ? | Pelisuunnittelu | 5 | | Miska/Kaikki |
 | ? | Erikoistehosteet | 10 |  | Miska |
-| ? | Äänet | 2 | | Kaikki |
 | ? | Musiikki | 10 | | Ville/Miska |
 | ? | Viimeistely | 20 | | Kaikki |
 

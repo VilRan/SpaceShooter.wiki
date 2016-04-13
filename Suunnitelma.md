@@ -128,6 +128,8 @@ Vanha:
 | 14 | Musiikki | 10 | 1 | Ville |
 | 14 | Äänet | 2 | 0,5 | Kaikki |
 | 14 | Prototyyppi 2 | | | Kaikki |
+| 15 | Pelimoottori |  10 | 3 | Ville |
+| 15 | Tavaraluettelo/Kauppa | 5 | 2 | Ville |
 | ? | Pelisuunnittelu | 5 | | Miska/Kaikki |
 | ? | Erikoistehosteet | 10 |  | Miska |
 | ? | Musiikki | 10 | | Ville/Miska |

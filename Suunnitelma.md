@@ -78,25 +78,25 @@ Toteutuneet/suunnitellut tunnit per viikko.
 <!---
 ---
 
-| Tehtävä                 | 8   | 10  | 11    | 12  | 13  | 14    | 15  | 16  | 17  | Vastuu        |
-| ----------------------- | --- | --- | ----- | --- | --- | ----- | --- | --- | --- | ------------- |
-| Ryhmä ja aihe           | 0,5 |     |       |     |     |       |     |     |     | Kaikki        |
-| Prototyyppi             |     | 4   |       |     |     |       |     |     |     | Ville         |
-| Suunnitelma             |     | 3,5 |       | 2/2 |     |       |     |     |     | Kaikki        |
-| Esitelmä                |     |     |       | 2/2 |     |       |     |     |     | Miska         |
-| UML ja luokat           |     | 3/2 |       |     |     |       |     |     |     | Ville, Kaikki |
-| Mockupit                |     |     | 1,5/2 |     |     |       |     |     |     | Kari          |
-| Pelisuunnittelu         |     |     | 2/3   |     |     |       |     |     |     | Miska, Kaikki |
-| Pelimoottori            |     |     | 2/3   | 2/3 | 4/5 | 1/10  |     |     |     | Ville         |
-| Musiikki                |     |     |       | 1/1 |     |2,5/2,5|     |     |     | Miska, Ville  |
-| Äänet                   |     |     |       |     |     |       |     |     |     | Kaikki        |
-| Viholliset, ohjelmointi |     |     |       |     | 4/10|       |     |     |     | Kari          |
-| Aseet, ohjelmointi      |     |     |       |     | 3/10|       |     |     |     | Kari          |
-| Grafiikat               |     |     |       |     | 1/10|       |     |     |     | Miska         |
-| Erikoistehosteet        |     |     |       |     |     |       |     |     |     | Miska         |
-| Päävalikko/Uusi peli    |     |     |       |     |     |  /5   |     |     |     | Kari          |
-| Asetukset/Highscore     |     |     |       |     |     |  /5   |     |     |     | Miska         |
-| Tavaraluettelo/Kauppa   |     |     |       |     |     | 2/5   |     |     |     | Ville         |
+| Tehtävä                 | 8   | 10  | 11    | 12  | 13  | 14    | 15    | 16  | 17  | Vastuu        |
+| ----------------------- | --- | --- | ----- | --- | --- | ----- | ----- | --- | --- | ------------- |
+| Ryhmä ja aihe           | 0,5 |     |       |     |     |       |       |     |     | Kaikki        |
+| Prototyyppi             |     | 4   |       |     |     |       |       |     |     | Ville         |
+| Suunnitelma             |     | 3,5 |       | 2/2 |     |       |       |     |     | Kaikki        |
+| Esitelmä                |     |     |       | 2/2 |     |       |       |     |     | Miska         |
+| UML ja luokat           |     | 3/2 |       |     |     |       |       |     |     | Ville, Kaikki |
+| Mockupit                |     |     | 1,5/2 |     |     |       |       |     |     | Kari          |
+| Pelisuunnittelu         |     |     | 2/3   |     |     |       |       |     |     | Miska, Kaikki |
+| Pelimoottori            |     |     | 2/3   | 2/3 | 4/5 | 1/10  |       |     |     | Ville         |
+| Musiikki                |     |     |       | 1/1 |     |2,5/2,5|       |     |     | Miska, Ville  |
+| Äänet                   |     |     |       |     |     |       |       |     |     | Kaikki        |
+| Viholliset, ohjelmointi |     |     |       |     | 4/10|       |       |     |     | Kari          |
+| Aseet, ohjelmointi      |     |     |       |     | 3/10|       |       |     |     | Kari          |
+| Grafiikat               |     |     |       |     | 1/10|       |       |     |     | Miska         |
+| Erikoistehosteet        |     |     |       |     |     |       |       |     |     | Miska         |
+| Päävalikko/Uusi peli    |     |     |       |     |     |  /5   |       |     |     | Kari          |
+| Asetukset/Highscore     |     |     |       |     |     |  /5   |  3/5  |     |     | Miska         |
+| Tavaraluettelo/Kauppa   |     |     |       |     |     | 2/5   |       |     |     | Ville         |
 
 ---
 

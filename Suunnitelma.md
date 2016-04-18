@@ -130,6 +130,7 @@ Vanha:
 | 14 | Prototyyppi 2 | | | Kaikki |
 | 15 | Pelimoottori |  10 | 7 | Ville |
 | 15 | Tavaraluettelo/Kauppa | 5 | 3 | Ville |
+| 16 | Pelimoottori |  10 | 1 | Ville |
 | ? | Pelisuunnittelu | 5 | | Miska/Kaikki |
 | ? | Erikoistehosteet | 10 |  | Miska |
 | ? | Musiikki | 10 | | Ville/Miska |

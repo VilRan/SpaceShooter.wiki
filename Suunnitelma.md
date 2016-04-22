@@ -133,10 +133,10 @@ Vanha:
 | 16 | Pelimoottori |  10 | 3 | Ville |
 | 16 | Viholliset, ohjelmointi | 10 | 3 | Kari |
 | 16 | Erikoistehosteet | 10 | 6 | Miska |
+| 16 | Viimeistely | 20 | 4 | Kaikki |
 | ? | Pelisuunnittelu | 5 | | Miska/Kaikki |
 | ? | Erikoistehosteet | 10 |  | Miska |
 | ? | Musiikki | 10 | | Ville/Miska |
-| ? | Viimeistely | 20 | | Kaikki |
 
 # Näyttösuunnitelmat, mockups (sisällytä raporttiin ja kerro näytöistä).
 

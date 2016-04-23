@@ -134,7 +134,7 @@ Vanha:
 | 16 | Viholliset, ohjelmointi | 10 | 3 | Kari |
 | 16 | Erikoistehosteet | 10 | 6 | Miska |
 | 16 | Viimeistely | 20 | 4 | Kaikki |
-| 16 | Viimeistely | 20 | 6 | Ville |
+| 16 | Viimeistely | 20 | 8 | Ville |
 | ? | Pelisuunnittelu | 5 | | Miska/Kaikki |
 | ? | Erikoistehosteet | 10 |  | Miska |
 | ? | Musiikki | 10 | | Ville/Miska |

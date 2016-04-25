@@ -130,11 +130,13 @@ Vanha:
 | 14 | Prototyyppi 2 | | | Kaikki |
 | 15 | Pelimoottori |  10 | 7 | Ville |
 | 15 | Tavaraluettelo/Kauppa | 5 | 3 | Ville |
+| 15 | Viholliset, ohjelmointi | 10 | 5 | Kari |
 | 16 | Pelimoottori |  10 | 3 | Ville |
 | 16 | Viholliset, ohjelmointi | 10 | 3 | Kari |
 | 16 | Erikoistehosteet | 10 | 6 | Miska |
 | 16 | Viimeistely | 20 | 4 | Kaikki |
 | 16 | Viimeistely | 20 | 12 | Ville |
+| 17 | Viimeistely | 20 | 4,5 | Kaikki |
 | ? | Pelisuunnittelu | 5 | | Miska/Kaikki |
 | ? | Erikoistehosteet | 10 |  | Miska |
 | ? | Musiikki | 10 | | Ville/Miska |

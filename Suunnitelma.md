@@ -136,6 +136,7 @@ Vanha:
 | 16 | Erikoistehosteet | 10 | 6 | Miska |
 | 16 | Viimeistely | 20 | 4 | Kaikki |
 | 16 | Viimeistely | 20 | 12 | Ville |
+| 16 | Alustavat grafiikat | 10 | 3 | Miska |
 | 17 | Viimeistely | 20 | 4,5 | Kaikki |
 | ? | Pelisuunnittelu | 5 | | Miska/Kaikki |
 | ? | Erikoistehosteet | 10 |  | Miska |

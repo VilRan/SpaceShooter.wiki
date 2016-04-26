@@ -139,6 +139,7 @@ Vanha:
 | 16 | Alustavat grafiikat | 10 | 3 | Miska |
 | 17 | Viimeistely | 20 | 4,5 | Kaikki |
 | 17 | Alustavat grafiikat | 10 | 7 | Miska |
+| 17 | Viimeistely | 20 | 3 | Ville |
 | ? | Pelisuunnittelu | 5 | | Miska/Kaikki |
 | ? | Erikoistehosteet | 10 |  | Miska |
 | ? | Musiikki | 10 | | Ville/Miska |
